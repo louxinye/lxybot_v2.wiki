@@ -13,17 +13,30 @@
 `!rest`为自己禁言1小时(休息套餐)  
 `!sleep`为自己禁言6小时(睡眠套餐)  
 `!afk[ <length><type>]`为自己禁言自定义时长, 默认5秒  
-　　参数: `length`为正整数, `type`为字符d、h、m、s的其中一个, 分别代表天时分秒  
+　　参数: `length`为正整数; `type`为字符d、h、m、s的其中一个, 分别代表天时分秒  
 　　举例: `!afk 30m`  
 
 ## 3. osu!基本指令——支持任意适用群、私聊  
 `!myid <osuid>`绑定自己的osu!账号  
 　　参数: `osuid`为你的游戏名, 请勿输入成uid  
-　　举例: !myid DalouBot  
+　　举例: `!myid DalouBot`  
 `!mypp`速查自己信息  
 
-## 4. 新人群月常打图活动——限定新人群、私聊  
-`!月常活动`查询活动细节  
+## 4. osu!pp图推荐系统——支持任意适用群、私聊  
+`!找图系统`查询找图系统细节  
+`!getmap[ with <mod>][ for <osuid>]`: 为指定的Mod和玩家寻找他合适的pp图(群聊返回5条结果,私聊返回15条结果)  
+　　如果不指定Mod, 则为全mod找图; 如果不指定玩家, 则默认为自己找图  
+　　参数: `mod`为歌曲模组缩写,若同时开启多个模组则之间不要加空格; `osuid`为玩家的游戏名, 请勿输入成uid    
+　　举例: `!getmap with EZ`　`!getmap for DalouBot`　`!getmap with EZDT for DalouBot`  
+`!banmap <bid>`: 为自己屏蔽某张图的推荐  
+　　参数: `bid`为歌曲特定地图编号, 请勿输入成地图集编号  
+　　举例: `!banmap 816600`  
+`!mapinfo <bid>`: 查询指定地图详细信息(私聊使用能返回更详细结果)  
+　　参数: `bid`为歌曲特定地图编号, 请勿输入成地图集编号  
+　　举例: `!mapinfo 816600`  
+
+## 5. 新人群月常打图活动——限定新人群、私聊  
+`!月常活动`查询月常活动细节  
 `!start_card <osuid>`加入月常活动。本活动为单独的一个子系统, 因此需要单独注册参加  
 　　参数: `osuid`为你的游戏名, 请勿输入成uid  
 　　举例: `!start_card DalouBot`  
