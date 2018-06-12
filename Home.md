@@ -35,7 +35,9 @@
 `!找图系统`查询找图系统细节  
 `!getmap[ with <mod>][ for <osuid>]`: 为指定的Mod和玩家寻找他合适的pp图(群聊返回5条结果,私聊返回15条结果)。如果不指定Mod, 则为全mod找图; 如果不指定玩家, 则默认为自己找图  
 　　参数: `mod`为歌曲模组缩写; `osuid`为玩家的游戏名, 请勿输入成uid    
-　　举例: `!getmap with EZ`　`!getmap for DalouBot`　`!getmap with EZDT for DalouBot`  
+　　举例: `!getmap with EZ`  
+　　　　　`!getmap for DalouBot`  
+　　　　　`!getmap with EZDT for DalouBot`  
 `!banmap <bid>`: 为自己屏蔽某张图的推荐  
 　　参数: `bid`为歌曲特定地图编号, 请勿输入成地图集编号  
 　　举例: `!banmap 816600`  
