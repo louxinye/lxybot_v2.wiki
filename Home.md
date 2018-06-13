@@ -81,6 +81,10 @@
 　　举例: `!card DalouBot`  
 `!card_p`查询抽卡概率  
 `!card_v`查询卡牌价值  
+`!boom<atPeople>`购买炸弹(-30金币)  
+　　参数: `atPeople`需要艾特一个指定用户  
+　　举例: `!boom@heisiban`  
+　　效果: 自己随机禁言30-200秒, 对方随机禁言相应的0.5-3倍时间  
 
 ## 9. 新人群chart活动
 文档施工中……
@@ -110,6 +114,12 @@
 `!stop_w`关闭osu!BP监视系统  
 `!noise`【已废除本指令】开启对应群的复读检测系统  
 `!stop_n`【已废除本指令】关闭对应群的复读检测系统  
+`!kill<atPeople>`踢掉指定人, 延迟1小时生效, 支持bot是管理员的群  
+　　参数: `atPeople`需要艾特一个指定用户  
+　　举例: `!kill@heisiban`  
+`!stop_k<atPeople>`取消踢掉指定人操作, 支持bot是管理员的群  
+　　参数: `atPeople`需要艾特一个指定用户  
+　　举例: `!stop_k@heisiban`  
 `!smoke<atPeople><time1><type1>[<time2><type2>][<time3><type3>]……`禁言指定用户, 支持bot是管理员的群  
 　　参数: `atPeople`需要艾特一个指定用户; `time`为正整数; `type`为字符d、h、m、s的其中一个, 分别代表天时分秒  
 　　举例: `!smoke@heisiban 30m`等效于禁言1800秒  
@@ -117,6 +127,8 @@
 　　　　　`!smoke@heisiban 10m40m70m`等效于禁言7200秒, 允许使用多组相同`type`  
 　　备注: 上述举例里面有个空格, 那是使用QQ艾特人时候自动生成的, 实际不需要你敲空格  
 `!unsmoke<atPeople>`解除指定用户禁言, 支持bot是管理员的群  
+　　参数: `atPeople`需要艾特一个指定用户  
+　　举例: `!unsmoke@heisiban`  
 `!update <osuid>`新人群月常打图活动中更新指定玩家的金币  
 　　参数: `osuid`为想要更新的玩家的游戏名, 请勿输入成uid  
 　　举例: `!update DalouBot`  
