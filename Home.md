@@ -100,7 +100,7 @@
 `!chart`查询本期chart内容  
 `!submit`提交24小时内最近15张成绩(包含失败、retry成绩), 同时分析是否有chart成绩并更新  
 `!mychart`查询自己的本期chart信息  
-`!chart_top[ <bid>]`查询本期chart成绩排名, 若不指定bid则返回全部的各前三名, 否则返回前七名  
+`!chart_top[ <bid>]`查询本期chart成绩排名, 若不指定bid则返回全部的各前三名, 否则返回前十名  
 　　参数: `bid`为歌曲特定地图编号, 请勿输入成地图集编号  
 　　举例: `!chart_top 1113308`  
 
